@@ -1,0 +1,153 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>AI LoRA Project</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    body{
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg,#0f0f0f,#1b1b2f,#16213e);
+      color:white;
+      overflow-x:hidden;
+    }
+
+    .container{
+      width:90%;
+      max-width:1200px;
+      margin:auto;
+      padding:50px 20px;
+      text-align:center;
+    }
+
+    h1{
+      font-size:4rem;
+      margin-bottom:20px;
+      background: linear-gradient(to right,#ffffff,#9ec5ff);
+      background-clip:text;
+      -webkit-background-clip:text;
+      color:transparent;
+      -webkit-text-fill-color:transparent;
+    }
+
+    .subtitle{
+      color:#d0d0d0;
+      font-size:1.2rem;
+      line-height:1.8;
+      max-width:800px;
+      margin:auto;
+      margin-bottom:60px;
+    }
+
+    .card{
+      background: rgba(255,255,255,0.08);
+      border:1px solid rgba(255,255,255,0.1);
+      backdrop-filter: blur(12px);
+      border-radius:25px;
+      padding:30px;
+      margin-bottom:50px;
+      box-shadow:0px 8px 30px rgba(0,0,0,0.4);
+      transition:0.3s ease;
+    }
+
+    .card:hover{
+      transform:translateY(-5px);
+      box-shadow:0px 12px 35px rgba(0,0,0,0.5);
+    }
+
+    h2{
+      margin-bottom:25px;
+      font-size:2rem;
+      color:#ffd369;
+    }
+
+    .workflow-img{
+      width:100%;
+      max-width:1000px;
+      border-radius:20px;
+      box-shadow:0px 0px 25px rgba(255,255,255,0.1);
+    }
+
+    .gallery{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+      gap:25px;
+      margin-top:20px;
+    }
+
+    .gallery img{
+      width:100%;
+      border-radius:20px;
+      transition:0.4s ease;
+      box-shadow:0px 0px 15px rgba(255,255,255,0.08);
+    }
+
+    .gallery img:hover{
+      transform:scale(1.03);
+      box-shadow:0px 0px 30px rgba(255,255,255,0.2);
+    }
+
+    footer{
+      margin-top:60px;
+      color:#a0a0a0;
+      font-size:0.95rem;
+      padding-bottom:20px;
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1>🎨 AI LoRA Project</h1>
+
+    <p class="subtitle">
+      A cinematic AI LoRA workflow project built using ComfyUI and Stable Diffusion
+      for generating consistent and stylized AI portraits through workflow-based generation.
+    </p>
+
+    <div class="card">
+
+      <h2>⚙️ Workflow</h2>
+
+      <img src="Lora_Workflow/Workflow.png" class="workflow-img">
+
+    </div>
+
+    <div class="card">
+
+      <h2>🖼️ Generated Outputs</h2>
+
+      <div class="gallery">
+
+        <img src="Output_Pictures/img1.jpeg">
+        <img src="Output_Pictures/img2.jpeg">
+        <img src="Output_Pictures/img3.jpeg">
+
+      </div>
+
+    </div>
+
+    <footer>
+      Created with ❤️ using ComfyUI & Stable Diffusion
+    </footer>
+
+  </div>
+
+</body>
+</html>
+```
